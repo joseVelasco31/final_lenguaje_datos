@@ -1,0 +1,141 @@
+id_ticket,titulo,descripcion,nombre_cliente,telefono_cliente,area_cliente,estado,fecha_creacion,fecha_cierre,detalle_solucion,id_miembro_asignado,id_categoria,id_prioridad
+1,Pantalla no se enciende,Monitor no responde,,,,abierto,2026-06-20 08:00:00,,,1,1,2
+2,Windows falla,Pantalla azul en inicio,,,,abierto,2026-06-20 09:15:00,,,2,2,3
+3,Internet lento,Conexion muy lenta,,,,abierto,2026-06-20 10:20:00,,,3,3,2
+4,No puedo entrar,Contrasena no funciona,,,,abierto,2026-06-20 11:30:00,,,1,4,3
+5,Chrome se cierra,Navegador crashea,,,,abierto,2026-06-20 13:45:00,,,2,2,1
+6,Impresora error,Impresora no responde,,,,abierto,2026-06-20 14:15:00,,,3,1,2
+7,Virus detectado,Amenaza de seguridad,,,,abierto,2026-06-20 08:30:00,,,3,2,3
+8,VPN no funciona,Red privada desconectada,,,,abierto,2026-06-20 09:00:00,,,2,3,2
+9,Cambiar contrasena,Solicitud de cambio seguro,,,,abierto,2026-06-20 10:30:00,,,1,4,1
+10,Disco lleno,Espacio insuficiente,,,,abierto,2026-06-20 15:45:00,,,2,1,2
+11,Teclado roto,Teclas no responden,,,,abierto,2026-06-20 12:00:00,,,3,1,1
+12,Email no sincroniza,Outlook sin correos nuevos,,,,abierto,2026-06-20 14:20:00,,,1,2,2
+13,Acceso a servidor,Necesito permiso de servidor,,,,abierto,2026-06-20 09:30:00,,,2,4,1
+14,Raton sin bateria,Inalambrico descargado,,,,abierto,2026-06-20 16:00:00,,,3,1,1
+15,Wifi inestable,Desconexiones frecuentes,,,,abierto,2026-06-20 13:00:00,,,1,3,2
+16,Excel congela,Archivos grandes se cuelgan,,,,abierto,2026-06-20 11:45:00,,,2,2,2
+17,Permisos perdidos,Carpeta inaccesible,,,,abierto,2026-06-20 10:15:00,,,1,4,1
+18,Photoshop falla,No abre aplicacion,,,,abierto,2026-06-20 09:00:00,,,3,2,2
+19,Webcam no detecta,Camara no funciona,,,,abierto,2026-06-20 15:30:00,,,2,1,2
+20,Windows bloqueado,Update congelado,,,,abierto,2026-06-20 16:20:00,,,2,2,3
+21,Windows bloqueado,Update congelado,,,,abierto,2026-06-20 16:20:00,,,2,2,3
+22,Pantalla no se enciende,Monitor no responde,,,,abierto,2026-06-20 08:00:00,,,1,1,2
+23,Windows falla,Pantalla azul en inicio,,,,abierto,2026-06-20 09:15:00,,,2,2,3
+24,Internet lento,Conexion muy lenta,,,,abierto,2026-06-20 10:20:00,,,3,3,2
+25,No puedo entrar,Contrasena no funciona,,,,abierto,2026-06-20 11:30:00,,,1,4,3
+26,Chrome se cierra,Navegador crashea,,,,abierto,2026-06-20 13:45:00,,,2,2,1
+27,Impresora error,Impresora no responde,,,,abierto,2026-06-20 14:15:00,,,3,1,2
+28,Virus detectado,Amenaza de seguridad,,,,abierto,2026-06-20 08:30:00,,,3,2,3
+29,VPN no funciona,Red privada desconectada,,,,abierto,2026-06-20 09:00:00,,,2,3,2
+30,Cambiar contrasena,Solicitud de cambio seguro,,,,abierto,2026-06-20 10:30:00,,,1,4,1
+31,Disco lleno,Espacio insuficiente,,,,abierto,2026-06-20 15:45:00,,,2,1,2
+32,Teclado roto,Teclas no responden,,,,abierto,2026-06-20 12:00:00,,,3,1,1
+33,Email no sincroniza,Outlook sin correos nuevos,,,,abierto,2026-06-20 14:20:00,,,1,2,2
+34,Acceso a servidor,Necesito permiso de servidor,,,,abierto,2026-06-20 09:30:00,,,2,4,1
+35,Raton sin bateria,Inalambrico descargado,,,,abierto,2026-06-20 16:00:00,,,3,1,1
+36,Wifi inestable,Desconexiones frecuentes,,,,abierto,2026-06-20 13:00:00,,,1,3,2
+37,Excel congela,Archivos grandes se cuelgan,,,,abierto,2026-06-20 11:45:00,,,2,2,2
+38,Permisos perdidos,Carpeta inaccesible,,,,abierto,2026-06-20 10:15:00,,,1,4,1
+39,Photoshop falla,No abre aplicacion,,,,abierto,2026-06-20 09:00:00,,,3,2,2
+40,Webcam no detecta,Camara no funciona,,,,abierto,2026-06-20 15:30:00,,,2,1,2
+41,Windows bloqueado,Update congelado,,,,abierto,2026-06-20 16:20:00,,,2,2,3
+42,Fax sin papel,Fax sin respuesta,,,,abierto,2026-06-19 08:00:00,,,3,1,1
+43,Licencia software,Necesito licencia Visual Studio,,,,abierto,2026-06-19 09:30:00,,,1,2,1
+44,Red lenta en horario pico,Ancho de banda insuficiente,,,,abierto,2026-06-19 10:45:00,,,2,3,2
+45,Microfono no funciona,No captura audio en Teams,,,,abierto,2026-06-19 11:20:00,,,3,1,2
+46,Respaldo urgente,Disco duro puede fallar,,,,abierto,2026-06-19 12:15:00,,,2,1,3
+47,Pantalla doble no funciona,Monitor secundario no detecta,,,,abierto,2026-06-19 13:30:00,,,1,1,1
+48,Duda politica contrasena,Consulta sobre politica,,,,abierto,2026-06-19 14:00:00,,,3,4,1
+49,Spam en correo,Demasiados correos spam,,,,abierto,2026-06-19 15:15:00,,,1,2,1
+50,Movil no sincroniza,Contactos no se sincronizan,,,,abierto,2026-06-19 16:00:00,,,2,3,1
+51,Compartir pantalla falla,Teams no deja compartir,,,,abierto,2026-06-19 16:45:00,,,3,2,2
+52,Capacitacion seguridad,Solicito capacitacion,,,,abierto,2026-06-18 08:30:00,,,1,4,1
+53,Datos perdidos apagon,Perdi documentos sin guardar,,,,abierto,2026-06-18 09:45:00,,,2,2,3
+54,Puerto USB muerto,Ninguno funciona,,,,abierto,2026-06-18 10:20:00,,,3,1,2
+55,VPN desconecta constante,Se cae la conexion,,,,abierto,2026-06-18 11:00:00,,,2,3,2
+56,Monitor parpadea,Pantalla inestable,,,,abierto,2026-06-18 12:15:00,,,1,1,2
+57,Certificado SSL error,Advertencia en navegador,,,,abierto,2026-06-18 13:30:00,,,3,3,2
+58,Auditoria permisos,Revisar acceso a recursos,,,,abierto,2026-06-18 14:45:00,,,1,4,1
+59,Laptop no carga,Bateria no carga,,,,abierto,2026-06-18 15:20:00,,,2,1,2
+60,Servidor caido dominio,Desconectado del dominio,,,,abierto,2026-06-18 16:00:00,,,3,3,3
+61,Permisos admin,Solicito acceso administrador,,,,abierto,2026-06-17 08:15:00,,,1,4,1
+62,Antivirus bloquea software,Programa legitimo bloqueado,,,,abierto,2026-06-17 09:30:00,,,2,2,2
+63,RDP muy lenta,Acceso remoto lento,,,,abierto,2026-06-17 10:45:00,,,3,3,2
+64,Backup antiguo inaccesible,No puedo recuperar archivo,,,,abierto,2026-06-17 11:20:00,,,1,1,3
+65,Cambio de equipo,Computadora muy lenta,,,,abierto,2026-06-17 12:00:00,,,2,1,1
+66,Error autenticacion app,No puedo iniciar sesion,,,,abierto,2026-06-17 13:15:00,,,3,4,2
+67,Respaldo fallo,Respaldo nocturno incompleto,,,,abierto,2026-06-17 14:30:00,,,1,2,3
+68,Consulta estandares seguridad,Cuales son los estandares,,,,abierto,2026-06-17 15:45:00,,,2,4,1
+69,Consulta estandares seguridad,Cuales son los estandares,,,,abierto,2026-06-17 15:45:00,,,2,4,1
+70,Pantalla negra reparada,Monitor defectuoso reemplazado,,,,cerrado,2026-06-01 08:00:00,2026-06-02 14:30:00,,1,1,2
+71,Windows actualizado,Sistema operativo actualizado,,,,cerrado,2026-06-02 09:15:00,2026-06-03 16:45:00,,2,2,3
+72,Ancho de banda optimizado,Red mejorada y testeada,,,,cerrado,2026-06-03 10:20:00,2026-06-04 11:00:00,,3,3,2
+73,Contrasena recuperada,Usuario reingresado exitosamente,,,,cerrado,2026-06-04 11:30:00,2026-06-04 12:15:00,,1,4,3
+74,Chrome reinstalado,Navegador funcionando correctamente,,,,cerrado,2026-06-05 13:45:00,2026-06-05 15:30:00,,2,2,1
+75,Impresora configurada,Dispositivo operativo nuevamente,,,,cerrado,2026-06-06 14:15:00,2026-06-07 10:20:00,,3,1,2
+76,Antivirus actualizado,Amenazas eliminadas y sistema limpio,,,,cerrado,2026-06-07 08:30:00,2026-06-08 17:00:00,,4,2,3
+77,VPN reconfigurada,Acceso remoto restaurado,,,,cerrado,2026-06-08 09:00:00,2026-06-09 15:00:00,,2,3,2
+78,Contrasena actualizada,Usuario con nuevas credenciales,,,,cerrado,2026-06-09 10:30:00,2026-06-09 11:15:00,,1,4,1
+79,Limpieza de disco realizada,Espacio recuperado exitosamente,,,,cerrado,2026-06-10 15:45:00,2026-06-11 09:30:00,,2,1,2
+80,Teclado reemplazado,Periférico nuevo instalado,,,,cerrado,2026-06-05 12:00:00,2026-06-06 09:45:00,,3,1,1
+81,Sincronizacion de Outlook,Correos sincronizados correctamente,,,,cerrado,2026-06-11 14:20:00,2026-06-12 10:00:00,,1,2,2
+82,Acceso a servidor otorgado,Permisos configurados para usuario,,,,cerrado,2026-06-06 09:30:00,2026-06-06 10:30:00,,2,4,1
+83,Raton nuevo entregado,Periférico funcional instalado,,,,cerrado,2026-06-07 16:00:00,2026-06-07 16:45:00,,3,1,1
+84,Conexion wifi estabilizada,Red sin desconexiones,,,,cerrado,2026-06-12 13:00:00,2026-06-13 14:30:00,,1,3,2
+85,Excel optimizado,Rendimiento mejorado,,,,cerrado,2026-06-08 11:45:00,2026-06-09 14:00:00,,2,2,2
+86,Permisos restaurados,Usuario con acceso a carpeta,,,,cerrado,2026-06-04 10:15:00,2026-06-04 11:30:00,,1,4,1
+87,Photoshop reparado,Aplicacion iniciando correctamente,,,,cerrado,2026-06-13 09:00:00,2026-06-14 11:30:00,,3,2,2
+88,Webcam detectada,Camara funcionando en Teams,,,,cerrado,2026-06-10 15:30:00,2026-06-11 10:00:00,,2,1,2
+89,Windows actualizado correctamente,Sistema en ultima version,,,,cerrado,2026-06-09 16:20:00,2026-06-10 14:00:00,,2,2,3
+90,Fax reparado,Dispositivo funcionando,,,,cerrado,2026-06-02 08:00:00,2026-06-02 09:15:00,,3,1,1
+91,Licencia entregada,Software licenciado para usuario,,,,cerrado,2026-06-01 09:30:00,2026-06-01 16:00:00,,1,2,1
+92,Ancho de banda ampliado,Conexion mejorada en horario pico,,,,cerrado,2026-06-12 10:45:00,2026-06-13 15:30:00,,2,3,2
+93,Microfono detectado,Funciona en videoconferencias,,,,cerrado,2026-06-11 11:20:00,2026-06-11 14:30:00,,3,1,2
+94,Respaldo completado,Datos respaldados exitosamente,,,,cerrado,2026-06-14 12:15:00,2026-06-14 18:00:00,,2,1,3
+95,Monitor secundario funcional,Pantalla doble operativa,,,,cerrado,2026-06-05 13:30:00,2026-06-06 10:00:00,,1,1,1
+96,Politica de seguridad explicada,Usuario informado de cambios,,,,cerrado,2026-06-02 14:00:00,2026-06-02 14:45:00,,3,4,1
+97,Filtro de spam activado,Correo limpio sin spam,,,,cerrado,2026-06-13 15:15:00,2026-06-14 10:00:00,,1,2,1
+98,Sincronizacion movil restaurada,Contactos sincronizados,,,,cerrado,2026-06-10 16:00:00,2026-06-11 17:00:00,,2,3,1
+99,Sincronizacion movil restaurada,Contactos sincronizados,,,,cerrado,2026-06-10 16:00:00,2026-06-11 17:00:00,,2,3,1
+100,Compartir pantalla habilitado,Teams funcionando correctamente,,,,cerrado,2026-06-15 16:45:00,2026-06-16 09:00:00,,3,2,2
+101,Capacitacion completada,Usuario certificado en seguridad,,,,cerrado,2026-06-01 08:30:00,2026-06-01 09:15:00,,1,4,1
+102,Datos recuperados,Archivo rescatado de backup,,,,cerrado,2026-06-15 09:45:00,2026-06-16 12:00:00,,2,2,3
+103,Puertos USB funcionales,Dispositivos externos operativos,,,,cerrado,2026-06-12 10:20:00,2026-06-13 15:00:00,,3,1,2
+104,VPN estable,Conexion sin interrupciones,,,,cerrado,2026-06-14 11:00:00,2026-06-15 10:30:00,,2,3,2
+105,Monitor sin parpadeos,Pantalla estable,,,,cerrado,2026-06-11 12:15:00,2026-06-11 13:00:00,,1,1,2
+106,Certificado SSL valido,Navegador sin advertencias,,,,cerrado,2026-06-16 13:30:00,2026-06-17 11:00:00,,3,3,2
+107,Auditoria realizada,Permisos validados correctamente,,,,cerrado,2026-06-02 14:45:00,2026-06-03 10:30:00,,1,4,1
+108,Bateria laptop cargando,Laptop operativa nuevamente,,,,cerrado,2026-06-16 15:20:00,2026-06-17 09:00:00,,2,1,2
+109,Servidor reincorporado,Dominio restaurado,,,,cerrado,2026-06-13 08:00:00,2026-06-13 12:00:00,,3,3,3
+110,Permisos administrativos otorgados,Usuario con privilegios,,,,cerrado,2026-06-05 08:15:00,2026-06-05 09:00:00,,1,4,1
+111,Antivirus exception creada,Software permitido en sistema,,,,cerrado,2026-06-15 09:30:00,2026-06-15 10:30:00,,2,2,2
+112,RDP optimizada,Acceso remoto rapido,,,,cerrado,2026-06-12 10:45:00,2026-06-12 16:30:00,,3,3,2
+113,Archivo backup restaurado,Usuario con datos recuperados,,,,cerrado,2026-06-17 11:20:00,2026-06-18 14:00:00,,1,1,3
+114,Equipamiento actualizado,Computadora nueva asignada,,,,cerrado,2026-06-06 12:00:00,2026-06-07 08:45:00,,2,1,1
+115,Autenticacion restaurada,Usuario puede iniciar sesion,,,,cerrado,2026-06-18 13:15:00,2026-06-19 10:00:00,,3,4,2
+116,Respaldo automatizado activo,Copias de seguridad en marcha,,,,cerrado,2026-06-10 14:30:00,2026-06-11 18:00:00,,1,2,3
+117,Estandares de seguridad confirmados,Politicas actualizadas y comunicadas,,,,cerrado,2026-06-03 15:45:00,2026-06-04 16:30:00,,2,4,1
+118,Mantenimiento preventivo completado,Equipos revisados y optimizados,,,,cerrado,2026-06-01 08:00:00,2026-06-02 16:00:00,,4,1,1
+119,Bateria reemplazada,Laptop operativa nuevamente,,,,cerrado,2026-06-03 09:30:00,2026-06-04 10:15:00,,4,1,2
+120,Cables de red reinstalados,Infraestructura en orden,,,,cerrado,2026-06-05 11:00:00,2026-06-06 14:30:00,,4,3,1
+121,Controladores actualizados,Componentes con ultimas versiones,,,,cerrado,2026-06-07 13:20:00,2026-06-08 15:45:00,,4,2,2
+122,Revision de hardware completada,Todos los dispositivos funcionales,,,,cerrado,2026-06-09 10:15:00,2026-06-10 16:00:00,,4,1,1
+123,Limpieza y mantenimiento,Equipos limpios sin polvo,,,,cerrado,2026-06-11 08:45:00,2026-06-12 12:30:00,,4,1,1
+124,Conexion de red optimizada,Velocidad mejorada en 30 por ciento,,,,cerrado,2026-06-13 14:00:00,2026-06-14 17:15:00,,4,3,2
+125,Fuente de poder reemplazada,Equipo con alimentacion estable,,,,cerrado,2026-06-15 09:00:00,2026-06-16 11:45:00,,4,1,3
+126,Ventiladores reparados,Sistema de enfriamiento operativo,,,,cerrado,2026-06-17 10:30:00,2026-06-18 13:00:00,,4,1,2
+127,Actualizacion de firmware,BIOS y drivers al dia,,,,cerrado,2026-06-04 15:15:00,2026-06-05 17:30:00,,4,2,1
+128,Mantenimiento de equipos pendiente,Proxima revision en 2 semanas,,,,abierto,2026-06-20 08:00:00,,,4,1,1
+129,Reparacion de monitor urgente,Pantalla con lineas horizontales,,,,abierto,2026-06-20 09:30:00,,,4,1,3
+130,Diagnostico de red solicitado,Investigar picos de latencia,,,,abierto,2026-06-20 11:00:00,,,4,3,2
+131,Instalacion de software de mantenimiento,Necesitamos herramientas de diagnostico,,,,abierto,2026-06-20 13:45:00,,,4,2,1
+132,Revision de backup de equipos,Verificar integridad de respaldos,,,,abierto,2026-06-20 15:20:00,,,4,1,2
+133,Teclado no funciona la letra R,la tecla R no funciona,,,,abierto,2026-06-22 22:46:26,,,1,1,2
+134,creacion de cuenta,soy nuevo en la empresa y necesito mis credenciales,,,,abierto,2026-06-22 23:31:54,,,3,4,1
+135,Problema con mi teclado numero,no puedo poner ninguna numero,,,,abierto,2026-06-22 23:44:16,,,4,5,1
+136,la vpn esta muy lenta,estoy que prendo y apago mi laptop y no se llega a salucionar mi problema con mi vpn,,,,abierto,2026-06-22 23:59:55,,,2,3,1
+137,problema con mi contraseña,no puedo ingresar a mi cuenta,,,,abierto,2026-06-23 00:13:21,,,3,4,2
+138,mi red esta muy lenta,mi wifi esta muy lenta y cuando le conecto por cable sigue igual de lento,,,,abierto,2026-06-23 00:24:17,,,2,3,2
+139,tengo con mi impresora,al imprimir no sale lo que se manda,,,,cerrado,2026-06-23 00:29:27,2026-06-23 00:30:34,,1,1,2
+140,problema con mi red,no me puedo conectar a mi vpn,Alex cordova,985447987,ventas,cerrado,2026-06-23 00:46:05,2026-06-23 00:47:10,se corrijio la conexion a la vpn,2,3,2

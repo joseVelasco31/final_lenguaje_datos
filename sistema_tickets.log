@@ -1,0 +1,18 @@
+[2026-06-23 02:03:01] Ticket TK-00141 creado | categoria=CUENTAS | prioridad=MEDIA | miembro=Roosevelt Orbegozo Dancourt
+[2026-06-23 07:09:06] Ticket TK-00142 creado | categoria=CUENTAS | prioridad=ALTA | miembro=Roosevelt Orbegozo Dancourt
+[2026-06-23 07:11:47] Ticket TK-00143 creado | categoria=HARDWARE | prioridad=ALTA | miembro=Jose Velasco Barrientos
+[2026-06-23 07:19:06] Ticket TK-00144 creado | categoria=CUENTAS | prioridad=ALTA | miembro=Roosevelt Orbegozo Dancourt
+[2026-06-23 07:38:58] Ticket TK-00142 reasignado: Roosevelt Orbegozo Dancourt -> Jose Velasco Barrientos | motivo: Es para soporte, ya que cuentas no ve tema de hardware
+[2026-06-23 07:52:32] Ticket TK-00144 reasignado: Roosevelt Orbegozo Dancourt -> Jose Velasco Barrientos | categoria: CUENTAS -> HARDWARE | motivo: No esta funcionando el boton de encendido
+[2026-06-23 07:56:20] Ticket TK-00144 cerrado | solucion: Se cambio de laptop
+[2026-06-23 08:01:56] Ticket TK-00145 creado | categoria=CUENTAS | prioridad=MEDIA | miembro=Roosevelt Orbegozo Dancourt
+[2026-06-23 13:39:43] Ticket TK-00146 creado | categoria=CUENTAS | prioridad=ALTA | miembro=Roosevelt Orbegozo Dancourt
+[2026-06-23 13:44:41] Ticket TK-00146 cerrado | solucion: Se cambio de contraseña y volvio a ingresar
+[2026-06-23 13:50:33] Ticket TK-00147 creado | categoria=CUENTAS | prioridad=MEDIA | miembro=Roosevelt Orbegozo Dancourt
+[2026-06-23 13:56:30] Ticket TK-00147 reasignado: Roosevelt Orbegozo Dancourt -> Jose Velasco Barrientos | categoria: CUENTAS -> SOFTWARE | motivo: No es un caso de cuentas
+[2026-06-23 14:00:55] Ticket TK-00147 eliminado permanentemente | titulo: No imprime | motivo: Se creo mal
+[2026-06-23 15:00:56] ERROR inesperado en el menu: 'NoneType' object has no attribute 'execute'
+[2026-06-23 15:01:13] ERROR inesperado en el menu: 'NoneType' object has no attribute 'execute'
+[2026-06-23 15:04:38] ERROR inesperado en el menu: 'NoneType' object has no attribute 'execute'
+[2026-06-23 15:08:09] ERROR inesperado en el menu: name 'torch' is not defined
+[2026-06-23 18:01:49] ERROR inesperado en el menu: 'NoneType' object has no attribute 'execute'
